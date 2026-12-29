@@ -1,0 +1,14 @@
+[
+    {  
+    "username":"moreneha1891@gmail.com",
+    "password":"Harshada@123",
+    "spec":"ValidUser"
+     },
+
+{
+    
+    "username":"invalid@gmail.com",
+    "password":"invalidlogin",
+    "spec":"InvalidUser"
+}
+]
