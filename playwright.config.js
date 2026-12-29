@@ -73,7 +73,7 @@ const config=({
           screenshot :'on',
           headless:false,
           video:'on-first-retry',
-          ...devices['iPhone 11 Pro Max']
+          ...devices['iPhone 12 Pro Max landscape']
         },
 
         

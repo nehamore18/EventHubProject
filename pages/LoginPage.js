@@ -10,6 +10,11 @@ this.signIn=page.getByRole('button',{name:'Sign In'});
 
 }
 
+async open()
+{
+    await this.page.goto("/login");
+}
+
 async validateLogin(username,password)
 {
     await this.username.fill(username);
